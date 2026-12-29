@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QbLite</string>
+
+    <!-- Common Actions -->
+    <string name="action_add">Add</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_ok">OK</string>
+    <string name="action_close">Close</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_pause_all">Pause All</string>
+    <string name="action_resume_all">Resume All</string>
+    <string name="action_exit">Exit</string>
+    <string name="action_search">Search torrents…</string>
+    <string name="action_sort">Sort</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_rss">RSS Feeds</string>
+    <string name="action_details">Details</string>
+    <string name="action_force_start">Force Start</string>
+    <string name="action_sequential">Sequential Download</string>
+    <string name="action_recheck">Force Recheck</string>
+    <string name="action_category_tag">Category / Tag</string>
+    <string name="action_copy_magnet">Copy Magnet Link</string>
+    <string name="action_more">More options</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_browse">Browse</string>
+    <string name="action_paste">Paste</string>
+
+    <!-- Main Screen -->
+    <string name="header_dht_nodes">DHT: %1$d</string>
+    <string name="header_active_total">%1$d/%2$d</string>
+    <string name="badge_wifi_only">Wi-Fi Only</string>
+    <string name="badge_battery_saver">Battery Saver</string>
+    <string name="badge_seq">SEQ</string>
+    <string name="badge_paused_wifi">Paused (No Wi-Fi)</string>
+
+    <!-- Filters -->
+    <string name="filter_all">All</string>
+    <string name="filter_downloading">Downloading</string>
+    <string name="filter_seeding">Seeding</string>
+    <string name="filter_paused">Paused</string>
+    <string name="filter_completed">Completed</string>
+    <string name="filter_checking">Checking</string>
+    <string name="filter_error">Error</string>
+
+    <!-- Sort -->
+    <string name="sort_name">Name</string>
+    <string name="sort_size">Size</string>
+    <string name="sort_progress">Progress</string>
+    <string name="sort_dl_speed">Download Speed</string>
+    <string name="sort_ul_speed">Upload Speed</string>
+    <string name="sort_date_added">Date Added</string>
+    <string name="sort_ascending">Ascending</string>
+    <string name="sort_descending">Descending</string>
+
+    <!-- Torrent Item -->
+    <string name="state_downloading">Downloading</string>
+    <string name="state_seeding">Seeding</string>
+    <string name="state_paused">Paused</string>
+    <string name="state_checking">Checking</string>
+    <string name="state_queued">Queued</string>
+    <string name="state_metadata">Metadata</string>
+    <string name="state_completed">Completed</string>
+    <string name="state_error">Error</string>
+    <string name="state_unknown">Unknown</string>
+    <string name="torrent_peers_seeds">S:%1$d  P:%2$d</string>
+    <string name="torrent_eta">ETA %1$s</string>
+    <string name="torrent_ratio">R %1$.2f</string>
+    <string name="torrent_play_pause">Play or pause torrent</string>
+    <string name="torrent_progress_fmt">%1$.1f%%</string>
+
+    <!-- Empty State -->
+    <string name="empty_title">No torrents yet</string>
+    <string name="empty_subtitle">Add a magnet link or open a .torrent file to start fast, lightweight downloads.</string>
+    <string name="empty_no_match_title">No matching torrents</string>
+    <string name="empty_no_match_subtitle">Try changing your search query or filter chip.</string>
+    <string name="empty_add_magnet">Add Magnet</string>
+    <string name="empty_open_torrent">Open .torrent</string>
+
+    <!-- Add Torrent Dialog -->
+    <string name="dialog_add_title">Add Torrent</string>
+    <string name="dialog_add_magnet_hint">Magnet URI (magnet:?xt=urn:btih:…)</string>
+    <string name="dialog_add_pick_file">Pick .torrent File</string>
+    <string name="dialog_add_file_selected">File: %1$s</string>
+    <string name="dialog_add_save_path">Save Directory</string>
+    <string name="dialog_add_category_hint">Category (optional)</string>
+    <string name="dialog_add_tags_hint">Tags, comma-separated (optional)</string>
+    <string name="dialog_add_sequential">Sequential download (streaming order)</string>
+    <string name="dialog_add_start_paused">Start paused</string>
+    <string name="error_invalid_torrent_input">Enter a valid magnet link or select a .torrent file</string>
+    <string name="error_add_failed">Failed to add torrent: %1$s</string>
+    <string name="toast_torrent_added">Torrent added</string>
+    <string name="toast_magnet_copied">Magnet link copied</string>
+    <string name="toast_torrent_deleted">Torrent removed</string>
+    <string name="toast_sequential_on">Sequential mode enabled</string>
+    <string name="toast_sequential_off">Sequential mode disabled</string>
+    <string name="toast_recheck_started">Recheck started</string>
+    <string name="toast_exit_confirm">Shutting down QbLite…</string>
+    <string name="toast_notification_denied">Notifications disabled; background status may be hidden</string>
+
+    <!-- Delete Dialog -->
+    <string name="dialog_delete_title">Delete Torrent</string>
+    <string name="dialog_delete_message">Remove \"%1$s\" from the transfer list?</string>
+    <string name="dialog_delete_files">Also delete downloaded files from storage</string>
+
+    <!-- Category / Tag Dialog -->
+    <string name="dialog_category_title">Edit Category &amp; Tags</string>
+    <string name="dialog_category_hint">Category (e.g. Linux, Movies)</string>
+    <string name="dialog_tags_hint">Tags (comma-separated)</string>
+
+    <!-- Settings Screen -->
+    <string name="title_settings">Settings</string>
+    <string name="pref_cat_storage">Storage</string>
+    <string name="pref_cat_speed">Speed &amp; Queue</string>
+    <string name="pref_cat_network">Network &amp; Protocol</string>
+    <string name="pref_cat_mobile">Mobile &amp; Battery</string>
+    <string name="pref_cat_appearance">Appearance</string>
+
+    <string name="pref_save_path_title">Default Download Folder</string>
+    <string name="pref_max_dl_title">Download Speed Limit (KB/s)</string>
+    <string name="pref_max_dl_summary">0 = Unlimited</string>
+    <string name="pref_max_ul_title">Upload Speed Limit (KB/s)</string>
+    <string name="pref_max_ul_summary">0 = Unlimited</string>
+    <string name="pref_max_active_dl_title">Max Active Downloads</string>
+    <string name="pref_max_active_seed_title">Max Active Seeds</string>
+    <string name="pref_max_active_total_title">Max Active Torrents</string>
+    <string name="pref_max_connections_title">Max Connections</string>
+
+    <string name="pref_dht_title">Enable DHT</string>
+    <string name="pref_dht_summary">Decentralized peer discovery (Distributed Hash Table)</string>
+    <string name="pref_pex_title">Enable PEX</string>
+    <string name="pref_pex_summary">Peer Exchange between connected clients</string>
+    <string name="pref_lsd_title">Enable LSD</string>
+    <string name="pref_lsd_summary">Local Service Discovery on Wi-Fi LAN</string>
+    <string name="pref_utp_title">Enable uTP</string>
+    <string name="pref_utp_summary">Micro Transport Protocol for congestion control</string>
+    <string name="pref_upnp_title">UPnP / NAT-PMP Port Forwarding</string>
+    <string name="pref_upnp_summary">Automatically map listening port on router</string>
+    <string name="pref_encryption_title">Protocol Encryption (MSE/PE)</string>
+    <string name="pref_listen_port_title">Listening Port</string>
+    <string name="pref_listen_port_summary">0 = Random port</string>
+
+    <string name="pref_wifi_only_title">Wi-Fi Only Mode</string>
+    <string name="pref_wifi_only_summary">Automatically pause transfers on cellular/metered networks</string>
+    <string name="pref_battery_saver_title">Battery Saver Throttling</string>
+    <string name="pref_battery_saver_summary">Reduce connections &amp; alert rate when Battery Saver is active</string>
+    <string name="pref_keep_awake_title">Keep Awake While Active</string>
+    <string name="pref_keep_awake_summary">Hold partial CPU wakelock only while transferring</string>
+    <string name="pref_start_on_boot_title">Start on Boot</string>
+    <string name="pref_start_on_boot_summary">Resume queued transfers after device restart</string>
+    <string name="pref_pause_on_exit_title">Pause All on Exit</string>
+    <string name="pref_pause_on_exit_summary">Pause active torrents when tapping Exit</string>
+
+    <string name="pref_theme_title">Theme</string>
+    <string-array name="pref_theme_entries">
+        <item>System Default</item>
+        <item>Dark (AMOLED)</item>
+        <item>Light</item>
+    </string-array>
+    <string-array name="pref_theme_values">
+        <item>system</item>
+        <item>dark</item>
+        <item>light</item>
+    </string-array>
+
+    <string-array name="pref_encryption_entries">
+        <item>Prefer Encrypted</item>
+        <item>Require Encrypted</item>
+        <item>Disabled (Allow Plaintext)</item>
+    </string-array>
+    <string-array name="pref_encryption_values">
+        <item>prefer</item>
+        <item>require</item>
+        <item>disable</item>
+    </string-array>
+
+    <!-- RSS Screen -->
+    <string name="title_rss">RSS Feeds</string>
+    <string name="rss_add_feed">Add RSS Feed</string>
+    <string name="rss_feed_name_hint">Feed name (optional)</string>
+    <string name="rss_feed_url_hint">RSS / Atom feed URL (https://…)</string>
+    <string name="rss_filter_hint">Filter items…</string>
+    <string name="rss_empty_title">No RSS feeds configured</string>
+    <string name="rss_empty_subtitle">Add an RSS or Atom torrent feed to browse and add releases with one tap.</string>
+    <string name="rss_no_items">No feed items found. Pull to refresh or adjust your filter.</string>
+    <string name="rss_add_torrent">Add</string>
+    <string name="rss_added">Added</string>
+    <string name="rss_error_url">Enter a valid http(s) feed URL</string>
+    <string name="rss_refreshing">Refreshing %1$d feed(s)…</string>
+    <string name="rss_refreshed">Loaded %1$d items</string>
+    <string name="rss_refresh_error">RSS error: %1$s</string>
+    <string name="rss_manage_feeds">Feeds (%1$d)</string>
+    <string name="rss_delete_feed_title">Remove RSS Feed</string>
+    <string name="rss_delete_feed_msg">Remove \"%1$s\"?</string>
+    <string name="rss_no_feeds_to_manage">No saved feeds</string>
+    <string name="rss_all_feeds">All Feeds</string>
+    <string name="rss_feed_added">Feed added</string>
+    <string name="rss_feed_removed">Feed removed</string>
+</resources>

@@ -1,0 +1,61 @@
+# Gradle & Build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Local machine configuration (contains SDK paths)
+local.properties
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+.navigation/
+.externalNativeBuild/
+.cxx/
+obj/
+
+# Signing keys & secrets (NEVER commit)
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.crt
+.env
+.env.*
+keystore.properties
+signing.properties
+google-services.json
+firebase-debug.log
+
+# Profiling, logs & dumps
+*.log
+*.hprof
+heapdump-*.hprof
+lint-results*.html
+lint-results*.xml
+
+# Screenshots & scratch artifacts
+*.png
+*.jpg
+*.jpeg
+*.webp
+!app/src/main/res/**
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tabs -->
+    <string name="detail_tab_stats">Stats</string>
+    <string name="detail_tab_files">Files</string>
+    <string name="detail_tab_trackers">Trackers</string>
+    <string name="detail_tab_peers">Peers</string>
+    <string name="detail_tab_pieces">Pieces</string>
+
+    <!-- Toolbar & actions -->
+    <string name="detail_action_back">Back</string>
+    <string name="detail_action_play">Resume</string>
+    <string name="detail_action_pause">Pause</string>
+    <string name="detail_menu_force_start">Force start</string>
+    <string name="detail_menu_sequential">Sequential download</string>
+    <string name="detail_menu_recheck">Recheck files</string>
+    <string name="detail_menu_copy_magnet">Copy magnet link</string>
+    <string name="detail_menu_move_storage">Move storage</string>
+    <string name="detail_menu_edit_category_tag">Edit category / tags</string>
+    <string name="detail_menu_limit_speeds">Speed limits</string>
+    <string name="detail_menu_delete">Delete torrent</string>
+
+    <!-- Toasts / feedback -->
+    <string name="detail_torrent_not_found">Torrent is no longer available</string>
+    <string name="detail_copied_to_clipboard">Copied %1$s</string>
+    <string name="detail_magnet_copied">Magnet link copied</string>
+    <string name="detail_recheck_started">Recheck started</string>
+    <string name="detail_reannounce_sent">Reannounce sent to trackers</string>
+    <string name="detail_sequential_on">Sequential mode enabled</string>
+    <string name="detail_sequential_off">Sequential mode disabled</string>
+    <string name="detail_force_start_on">Force start enabled</string>
+    <string name="detail_storage_moved">Moving storage…</string>
+    <string name="detail_invalid_path">Please enter a valid path</string>
+    <string name="detail_invalid_tracker">Please enter a valid tracker URL</string>
+    <string name="detail_tracker_added">Tracker added</string>
+    <string name="detail_tracker_removed">Tracker removed</string>
+    <string name="detail_limits_updated">Speed limits updated</string>
+    <string name="detail_category_updated">Category &amp; tags updated</string>
+    <string name="detail_na">—</string>
+    <string name="detail_unlimited">Unlimited</string>
+    <string name="detail_yes">Yes</string>
+    <string name="detail_no">No</string>
+
+    <!-- Header -->
+    <string name="detail_progress_format">%.1f%%</string>
+    <string name="detail_speed_dl_format">↓ %1$s</string>
+    <string name="detail_speed_ul_format">↑ %1$s</string>
+    <string name="detail_eta_format">ETA %1$s</string>
+
+    <!-- Stats tab -->
+    <string name="detail_stats_section_transfer">Transfer</string>
+    <string name="detail_stats_section_info">Torrent Info</string>
+    <string name="detail_stats_section_connections">Connections</string>
+    <string name="detail_stats_dl_speed">Download speed</string>
+    <string name="detail_stats_ul_speed">Upload speed</string>
+    <string name="detail_stats_dl_avg">Avg download</string>
+    <string name="detail_stats_ul_avg">Avg upload</string>
+    <string name="detail_stats_downloaded">Downloaded</string>
+    <string name="detail_stats_uploaded">Uploaded</string>
+    <string name="detail_stats_total_size">Total size</string>
+    <string name="detail_stats_ratio">Share ratio</string>
+    <string name="detail_stats_eta">ETA</string>
+    <string name="detail_stats_wasted">Wasted</string>
+    <string name="detail_stats_infohash_v1">Infohash v1</string>
+    <string name="detail_stats_infohash_v2">Infohash v2</string>
+    <string name="detail_stats_save_path">Save path</string>
+    <string name="detail_stats_category">Category</string>
+    <string name="detail_stats_tags">Tags</string>
+    <string name="detail_stats_added">Added</string>
+    <string name="detail_stats_completed">Completed</string>
+    <string name="detail_stats_created_by">Created by</string>
+    <string name="detail_stats_comment">Comment</string>
+    <string name="detail_stats_pieces">Pieces</string>
+    <string name="detail_stats_private">Private torrent</string>
+    <string name="detail_stats_seeds">Seeds</string>
+    <string name="detail_stats_peers">Peers</string>
+    <string name="detail_stats_availability">Availability</string>
+    <string name="detail_stats_sequential">Sequential mode</string>
+    <string name="detail_stats_dl_limit">Download limit</string>
+    <string name="detail_stats_ul_limit">Upload limit</string>
+    <string name="detail_stats_conn_format">%1$d (%2$d total)</string>
+    <string name="detail_stats_pieces_format">%1$d / %2$d (%3$s each)</string>
+    <string name="detail_stats_availability_format">%.2f</string>
+    <string name="detail_stats_ratio_format">%.2f</string>
+    <string name="detail_stats_tap_to_copy">Tap hash to copy</string>
+
+    <!-- Files tab -->
+    <string name="detail_files_select_all">Select All</string>
+    <string name="detail_files_skip_all">Skip All</string>
+    <string name="detail_files_normal_all">Normal All</string>
+    <string name="detail_files_summary_format">%1$d / %2$d selected · %3$s / %4$s</string>
+    <string name="detail_files_empty">Metadata not yet available</string>
+    <string name="detail_priority_skip">SKIP</string>
+    <string name="detail_priority_low">LOW</string>
+    <string name="detail_priority_normal">NORMAL</string>
+    <string name="detail_priority_high">HIGH</string>
+    <string name="detail_file_include_desc">Toggle file download</string>
+
+    <!-- Trackers tab -->
+    <string name="detail_trackers_add">Add Tracker</string>
+    <string name="detail_trackers_reannounce">Reannounce All</string>
+    <string name="detail_trackers_empty">No trackers configured</string>
+    <string name="detail_tracker_tier_format">Tier %1$d</string>
+    <string name="detail_tracker_stats_format">S: %1$d · P: %2$d · DL: %3$d</string>
+    <string name="detail_tracker_status_working">Working</string>
+    <string name="detail_tracker_status_updating">Updating</string>
+    <string name="detail_tracker_status_error">Error</string>
+    <string name="detail_tracker_status_disabled">Disabled</string>
+    <string name="detail_tracker_status_idle">Not contacted</string>
+    <string name="detail_tracker_copy">Copy URL</string>
+    <string name="detail_tracker_remove">Remove</string>
+
+    <!-- Peers tab -->
+    <string name="detail_peers_summary_format">%1$d connected · %2$d seeds · %3$d leechers</string>
+    <string name="detail_peers_proto_format">uTP: %1$d · TCP: %2$d</string>
+    <string name="detail_peers_empty">No peers connected</string>
+    <string name="detail_peer_unknown_client">Unknown client</string>
+    <string name="detail_peer_speeds_format">↓ %1$s  ↑ %2$s</string>
+    <string name="detail_peer_progress_format">%.0f%%</string>
+
+    <!-- Pieces tab -->
+    <string name="detail_pieces_legend_have">Have</string>
+    <string name="detail_pieces_legend_downloading">Downloading</string>
+    <string name="detail_pieces_legend_missing">Missing</string>
+    <string name="detail_pieces_have_label">Completed pieces</string>
+    <string name="detail_pieces_size_label">Piece size</string>
+    <string name="detail_pieces_sequential_label">Sequential mode</string>
+    <string name="detail_pieces_availability_label">Availability</string>
+    <string name="detail_pieces_first_last_badge">First/Last Priority</string>
+    <string name="detail_pieces_sequential_badge">Sequential</string>
+    <string name="detail_pieces_count_format">%1$d / %2$d</string>
+    <string name="detail_pieces_empty">Piece map unavailable</string>
+
+    <!-- Dialogs -->
+    <string name="detail_dialog_add_tracker_title">Add tracker</string>
+    <string name="detail_dialog_tracker_url_hint">Tracker URL (udp:// or https://)</string>
+    <string name="detail_dialog_tracker_tier_hint">Tier (0 = primary)</string>
+    <string name="detail_dialog_add">Add</string>
+    <string name="detail_dialog_cancel">Cancel</string>
+    <string name="detail_dialog_save">Save</string>
+    <string name="detail_dialog_apply">Apply</string>
+    <string name="detail_dialog_delete">Delete</string>
+
+    <string name="detail_dialog_move_title">Move storage</string>
+    <string name="detail_dialog_move_path_hint">Destination directory</string>
+    <string name="detail_dialog_move_pick_folder">Browse folder (SAF)</string>
+    <string name="detail_dialog_move_saf_note">For SAF-only URIs, choose a filesystem path when possible or copy files manually.</string>
+    <string name="detail_dialog_move">Move</string>
+
+    <string name="detail_dialog_limits_title">Speed limits (KiB/s)</string>
+    <string name="detail_dialog_limits_dl_hint">Download limit (0 = unlimited)</string>
+    <string name="detail_dialog_limits_ul_hint">Upload limit (0 = unlimited)</string>
+
+    <string name="detail_dialog_category_title">Edit category &amp; tags</string>
+    <string name="detail_dialog_category_hint">Category</string>
+    <string name="detail_dialog_tags_hint">Tags (comma-separated)</string>
+
+    <string name="detail_dialog_delete_title">Delete torrent?</string>
+    <string name="detail_dialog_delete_message">Remove \"%1$s\" from the list?</string>
+    <string name="detail_dialog_delete_files">Also delete downloaded files from storage</string>
+</resources>

@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory
+        android:title="@string/pref_cat_storage"
+        app:iconSpaceReserved="false">
+
+        <Preference
+            android:key="pref_download_path"
+            android:title="@string/pref_save_path_title"
+            android:summary=""
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/pref_cat_speed"
+        app:iconSpaceReserved="false">
+
+        <EditTextPreference
+            android:key="pref_download_limit_kbps"
+            android:title="@string/pref_max_dl_title"
+            android:summary="@string/pref_max_dl_summary"
+            android:defaultValue="0"
+            android:inputType="number"
+            app:useSimpleSummaryProvider="false"
+            app:iconSpaceReserved="false" />
+
+        <EditTextPreference
+            android:key="pref_upload_limit_kbps"
+            android:title="@string/pref_max_ul_title"
+            android:summary="@string/pref_max_ul_summary"
+            android:defaultValue="0"
+            android:inputType="number"
+            app:useSimpleSummaryProvider="false"
+            app:iconSpaceReserved="false" />
+
+        <EditTextPreference
+            android:key="pref_max_active_downloads"
+            android:title="@string/pref_max_active_dl_title"
+            android:defaultValue="3"
+            android:inputType="number"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+
+        <EditTextPreference
+            android:key="pref_max_active_seeds"
+            android:title="@string/pref_max_active_seed_title"
+            android:defaultValue="3"
+            android:inputType="number"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+
+        <EditTextPreference
+            android:key="pref_max_active_total"
+            android:title="@string/pref_max_active_total_title"
+            android:defaultValue="5"
+            android:inputType="number"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+
+        <EditTextPreference
+            android:key="pref_max_connections"
+            android:title="@string/pref_max_connections_title"
+            android:defaultValue="150"
+            android:inputType="number"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/pref_cat_network"
+        app:iconSpaceReserved="false">
+
+        <SwitchPreferenceCompat
+            android:key="pref_enable_dht"
+            android:title="@string/pref_dht_title"
+            android:summary="@string/pref_dht_summary"
+            android:defaultValue="true"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
+            android:key="pref_enable_pex"
+            android:title="@string/pref_pex_title"
+            android:summary="@string/pref_pex_summary"
+            android:defaultValue="true"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
+            android:key="pref_enable_lsd"
+            android:title="@string/pref_lsd_title"
+            android:summary="@string/pref_lsd_summary"
+            android:defaultValue="true"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
+            android:key="pref_enable_utp"
+            android:title="@string/pref_utp_title"
+            android:summary="@string/pref_utp_summary"
+            android:defaultValue="true"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
+            android:key="pref_enable_upnp"
+            android:title="@string/pref_upnp_title"
+            android:summary="@string/pref_upnp_summary"
+            android:defaultValue="true"
+            app:iconSpaceReserved="false" />
+
+        <ListPreference
+            android:key="pref_encryption_mode"
+            android:title="@string/pref_encryption_title"
+            android:entries="@array/pref_encryption_entries"
+            android:entryValues="@array/pref_encryption_values"
+            android:defaultValue="prefer"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+
+        <EditTextPreference
+            android:key="pref_listen_port"
+            android:title="@string/pref_listen_port_title"
+            android:summary="@string/pref_listen_port_summary"
+            android:defaultValue="0"
+            android:inputType="number"
+            app:useSimpleSummaryProvider="false"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/pref_cat_mobile"
+        app:iconSpaceReserved="false">
+
+        <SwitchPreferenceCompat
+            android:key="pref_wifi_only"
+            android:title="@string/pref_wifi_only_title"
+            android:summary="@string/pref_wifi_only_summary"
+            android:defaultValue="false"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
+            android:key="pref_battery_saver_throttle"
+            android:title="@string/pref_battery_saver_title"
+            android:summary="@string/pref_battery_saver_summary"
+            android:defaultValue="true"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
+            android:key="pref_keep_awake"
+            android:title="@string/pref_keep_awake_title"
+            android:summary="@string/pref_keep_awake_summary"
+            android:defaultValue="true"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
+            android:key="pref_start_on_boot"
+            android:title="@string/pref_start_on_boot_title"
+            android:summary="@string/pref_start_on_boot_summary"
+            android:defaultValue="false"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
+            android:key="pref_pause_on_exit"
+            android:title="@string/pref_pause_on_exit_title"
+            android:summary="@string/pref_pause_on_exit_summary"
+            android:defaultValue="true"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/pref_cat_appearance"
+        app:iconSpaceReserved="false">
+
+        <ListPreference
+            android:key="pref_theme_mode"
+            android:title="@string/pref_theme_title"
+            android:entries="@array/pref_theme_entries"
+            android:entryValues="@array/pref_theme_values"
+            android:defaultValue="dark"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+</PreferenceScreen>
